@@ -1,3 +1,6 @@
+### Why No Run?
+Find out why a GitHub Actions workflow missed a pull request. See which changed file a filter excluded, or which event was missing. [Run the diagnostic and replay two real pull requests](https://github.com/genomics-dot/why-no-run)
+
 ### Photo Packet
 Turn photos into one captioned PDF that fits an upload limit. Make a move-in report, repair request or receipt packet in your browser. [Try Photo Packet](https://genomics-dot.github.io/photo-packet/) · [Source and examples](https://github.com/genomics-dot/photo-packet)
 
